@@ -4,3 +4,9 @@
 @media(max-width:800px){.nav-toggle{display:block}.header-inner{min-height:64px}.nav-links{display:none;position:absolute;left:0;right:0;top:64px;background:#171d2e;flex-direction:column;align-items:stretch;padding:12px 24px 22px;gap:2px;box-shadow:0 12px 20px rgba(0,0,0,.2)}.nav-links.show{display:flex}.nav-links a{padding:9px 0;border-bottom:1px solid #3e4352}.moon{width:105px;height:105px;right:5%;top:49px;opacity:.6}.hero-inner{min-height:440px}.books{gap:18px}.book-art{height:300px}.about-layout{grid-template-columns:1fr;gap:25px}.detail-grid{gap:24px}.feature-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.container{width:min(100% - 28px,1120px)}.section{padding:55px 0}.hero-inner{min-height:425px;padding:80px 0 90px}.hero h1{font-size:3.15rem}.hero-copy{max-width:100%}.hero-desc{font-size:.93rem}.books,.gallery,.detail-grid{grid-template-columns:1fr}.book-art{height:380px}.book-art img{object-position:center 28%}.quick{grid-template-columns:1fr 1fr}.quick a{min-height:100px}.feature-grid{grid-template-columns:1fr}.gallery img{height:360px}.page-hero{padding:48px 0}.page-section{padding:40px 0 56px}.about-band{padding:55px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* DIGUT traditional hanji ornament: shared by existing subpages */
+body{background-color:#f5efe3;background-image:url("hanji-ornament.webp");background-repeat:repeat-y;background-position:center top;background-size:100% auto;background-attachment:scroll}
+.paper{background:linear-gradient(rgba(248,242,232,.88),rgba(242,233,219,.88)),url("hanji-ornament.webp") center top/100% auto repeat-y}
+.page-section{background:transparent}
+@media(max-width:600px){body{background-size:150% auto}.paper{background-size:auto,150% auto}}
